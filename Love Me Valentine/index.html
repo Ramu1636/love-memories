@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Do you love me?</title>
+</head>
+<!-- Love Rain Container -->
+<div id="love-rain"></div>
+
+<body>
+
+<div class="question-container container">
+<video class="local-gif" src="Reply me love.mp4" autoplay muted loop></video>
+  <h2 class="question">Will You Marry Me🥺</h2>
+  <div class="button-container">
+    <button class="yes-btn btn js-yes-btn">Yes</button>
+    <button class="no-btn btn js-no-btn">No</button>
+  </div>
+</div>
+<div class="result-container container">
+  <video class="gif-result" src="Love me.mp4" autoplay loop></video>
+  <h2>Black Beautyyyyyy😘</h2>
+  <button class="Our-Love-Memories">Our Love Memories</button>
+</div>
+
+<!-- starting -->
+<!-- Mail Landing Screen -->
+<div class="mail-screen container" style="display:none;">
+  <h2 class="mail-title">👇</h2>
+  <img
+    src="mail-big.png"
+    alt="Mail"
+    class="mail-big"
+    id="openMainMail"
+  />
+</div>
+
+<!-- Mail Grid Screen -->
+<div class="mail-grid-screen container" style="display:none;">
+  <h2 class="mail-title">Just for You 💖</h2>
+
+  <div class="mail-grid">
+  <img src="mail-big.png" class="mail-item" data-index="0" />
+  <img src="mail-big.png" class="mail-item" data-index="1" />
+  <img src="mail-big.png" class="mail-item" data-index="2" />
+  <img src="mail-big.png" class="mail-item" data-index="3" />
+</div>
+
+</div>
+<!-- ending -->
+
+<!-- Letter Viewer Screen -->
+<div class="letter-screen container" style="display:none;">
+  <div class="letter-card">
+    
+    <!-- Media -->
+    <div class="letter-media">
+      <img id="letterImage" src="" alt="Memory" />
+      <!-- later you can switch to <video> -->
+    </div>
+
+    <!-- Text -->
+    <div class="letter-text">
+      <p id="letterMessage"></p>
+      <button class="back-btn" id="backToMails">Back</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- ending -->
+
+<div class="cssload-main">
+  <div class="cssload-heart">
+    <span class="cssload-heartL"></span>
+    <span class="cssload-heartR"></span>
+    <span class="cssload-square"></span>
+  </div>
+  <div class="cssload-shadow"></div>
+</div>
+<script src="script.js"></script>
+
+
+
+
+
+
+
+
+</body>
+</html>
